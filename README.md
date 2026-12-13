@@ -1,3 +1,5 @@
+![AI-VIBE-CHAT-V2 — project banner](assets/banner.svg)
+
 <div align="center">
 
 # ⚡ AI-VIBE-CHAT-V2
