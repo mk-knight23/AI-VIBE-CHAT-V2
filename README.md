@@ -160,8 +160,7 @@ npm run dev          # Development
 npm run build        # Production build
 npm run preview      # Preview
 npm run check        # Svelte type-check
-npm run lint         # ESLint + Prettier
-npm run test         # Vitest
+npm run test:unit    # Vitest
 npm run test:e2e     # Playwright
 ```
 
